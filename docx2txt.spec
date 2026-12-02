@@ -1,10 +1,10 @@
 Summary: cli tool to convert docx to ascii txt files
 Name: docx2txt
 Version: 1.4
-Release: 1
+Release: 2
 Group: Office
 License: GPLv3
-Url: https://sourceforge.net/projects/docx2txt
+Url: https://sourceforge.net/projects/docx2txt/
 Source0: http://downloads.sourceforge.net/project/docx2txt/docx2txt/v1.2/%{name}-%{version}.tgz
 BuildArch: noarch
 Requires: unzip
